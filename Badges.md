@@ -1,0 +1,1 @@
+Build, npm package, gitter, code coverage, Travis CI, etc.  
